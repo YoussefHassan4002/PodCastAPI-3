@@ -1,0 +1,3 @@
+C:\Users\youss\OneDrive\Desktop\PodCasytAPI-2\publish\Podcast.Core.dll
+C:\Users\youss\OneDrive\Desktop\PodCasytAPI-2\publish\Podcast.Core.deps.json
+C:\Users\youss\OneDrive\Desktop\PodCasytAPI-2\publish\Podcast.Core.pdb

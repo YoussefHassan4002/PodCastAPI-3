@@ -1,0 +1,13 @@
+2026-01-09 16:10:13.701 +02:00 [INF] Start installing Hangfire SQL objects...
+2026-01-09 16:10:27.123 +02:00 [INF] Start installing Hangfire SQL objects...
+2026-01-09 16:10:27.303 +02:00 [INF] Hangfire SQL objects installed.
+2026-01-09 16:10:27.483 +02:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: (localdb)\mssqllocaldb@PodcastDb'
+2026-01-09 16:10:27.483 +02:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-01-09 16:10:27.483 +02:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-01-09 16:10:27.493 +02:00 [INF] Server hinattasss:31696:1afa32c5 successfully announced in 5.0662 ms
+2026-01-09 16:10:27.494 +02:00 [INF] Server hinattasss:31696:1afa32c5 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, SqlServerHeartbeatProcess, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-01-09 16:10:27.497 +02:00 [INF] Server hinattasss:31696:1afa32c5 all the dispatchers started

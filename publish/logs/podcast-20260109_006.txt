@@ -1,0 +1,58 @@
+2026-01-09 16:11:44.208 +02:00 [INF] Start installing Hangfire SQL objects...
+2026-01-09 16:11:44.324 +02:00 [INF] Hangfire SQL objects installed.
+2026-01-09 16:11:44.482 +02:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5000: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.DefaultAddressStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-01-09 16:12:52.838 +02:00 [INF] Start installing Hangfire SQL objects...
+2026-01-09 16:12:53.034 +02:00 [INF] Hangfire SQL objects installed.
+2026-01-09 16:12:53.190 +02:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: (localdb)\mssqllocaldb@PodcastDb'
+2026-01-09 16:12:53.191 +02:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-01-09 16:12:53.192 +02:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-01-09 16:12:53.204 +02:00 [INF] Server hinattasss:31576:2ca277b6 successfully announced in 5.297 ms
+2026-01-09 16:12:53.207 +02:00 [INF] Server hinattasss:31576:2ca277b6 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, SqlServerHeartbeatProcess, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-01-09 16:12:53.211 +02:00 [INF] Server hinattasss:31576:2ca277b6 all the dispatchers started
+2026-01-09 16:13:51.915 +02:00 [INF] HTTP GET /swagger responded 301 in 5.2704 ms
+2026-01-09 16:13:51.951 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 26.6446 ms
+2026-01-09 16:13:51.965 +02:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 8.6762 ms
+2026-01-09 16:13:51.966 +02:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 7.9415 ms
+2026-01-09 16:13:51.971 +02:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 12.8476 ms
+2026-01-09 16:13:52.046 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 1.0996 ms
+2026-01-09 16:13:52.150 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 41.5050 ms
+2026-01-09 16:13:52.384 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 0.2200 ms
+2026-01-09 16:13:52.445 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3.7604 ms
+2026-01-09 16:13:52.757 +02:00 [INF] HTTP GET /swagger/index.html responded 200 in 0.2502 ms
+2026-01-09 16:13:52.790 +02:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 4.2699 ms
+2026-01-09 16:14:35.812 +02:00 [WRN] Stopping the server due to DomainUnload or ProcessExit event...
+2026-01-09 16:14:35.813 +02:00 [INF] Server hinattasss:31576:2ca277b6 caught stopping signal...
+2026-01-09 16:14:35.816 +02:00 [INF] Server hinattasss:31576:2ca277b6 caught stopped signal...
+2026-01-09 16:14:35.817 +02:00 [WRN] Server hinattasss:31576:2ca277b6 caught shutdown signal...
+2026-01-09 16:14:35.818 +02:00 [WRN] Server hinattasss:31576:2ca277b6 stopped non-gracefully due to Worker. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+2026-01-09 16:14:35.828 +02:00 [INF] Server hinattasss:31576:2ca277b6 successfully reported itself as stopped in 7.6355 ms
+2026-01-09 16:14:35.830 +02:00 [INF] Server hinattasss:31576:2ca277b6 has been stopped in total 14.6553 ms
